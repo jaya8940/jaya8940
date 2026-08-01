@@ -1,99 +1,153 @@
 <h1 align="center">Hi 👋, I'm Jaya Kumar</h1>
 
 <h3 align="center">
-CSBS Student | Java Developer | AI & IoT Enthusiast | Prompt Engineer
+Java Developer | CSBS Student | Full-Stack & AI Enthusiast
 </h3>
 
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech Computer Science and Business Systems (CSBS)
-- 💻 Passionate about Java Development
-- 🤖 Exploring Artificial Intelligence & Prompt Engineering
-- 🌐 Learning Data Structures & Algorithms
-- 🚀 Interested in Full Stack Development
-- 📚 Currently preparing for Placement Interviews
+<p align="center">
+  <a href="https://github.com/jaya8940">
+    <img src="https://komarev.com/ghpvc/?username=jaya8940&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+  </a>
+</p>
 
 ---
 
-## 🚀 Skills
+## 👨‍💻 Professional Summary
+
+I am a **Computer Science and Business Systems (CSBS) student** with a strong interest in **Java Development, Full-Stack Development, Artificial Intelligence, and IoT**.
+
+I enjoy building practical software solutions, learning modern technologies, and improving my problem-solving skills through **Data Structures and Algorithms**. I am currently preparing for software development roles and opportunities where I can apply my technical knowledge, collaborate with teams, and continue learning.
+
+* 💻 Interested in **Java and Backend Development**
+* 🌐 Exploring **Full-Stack Web Development**
+* 🧠 Learning **Data Structures and Algorithms**
+* 🤖 Interested in **AI, AI Agents, and Prompt Engineering**
+* 📡 Experienced with **IoT-based projects**
+* 🚀 Preparing for **Software Developer and Placement Interviews**
+
+---
+
+## 🛠️ Technical Skills
 
 ### Programming Languages
-- Java
-- Python
-- C
 
-### Web Development
-- HTML
-- CSS
-- JavaScript
+<p>
+  <img src="https://skillicons.dev/icons?i=java,c" />
+</p>
 
-### Database
-- MySQL
+### Web Technologies
 
-### Tools
-- Git
-- GitHub
-- VS Code
-- IntelliJ IDEA
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,javascript" />
+</p>
 
-### Learning
-- Spring Boot
-- React
-- AI Agents
-- Prompt Engineering
+### Backend & Database
 
----
+<p>
+  <img src="https://skillicons.dev/icons?i=spring,mysql" />
+</p>
 
-## 📌 Projects
+### Tools & Platforms
 
-### 🔥 LPG Gas Leak Detection using IoT
-- Detects LPG gas leakage
-- Sends alerts through Blynk
-- Email notification system
-- Arduino + Sensors
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+</p>
 
----
+### Currently Learning
 
-### 🤖 Leave Management Agent
-AI-based leave request processing system with automation.
+* Java Collections Framework
+* Data Structures and Algorithms
+* Spring Boot
+* React
+* REST APIs
+* AI Agents
+* Prompt Engineering
 
 ---
 
-## 🌱 Currently Learning
+## 📌 Featured Projects
 
-- Data Structures & Algorithms
-- Java Collections
-- Spring Boot
-- Git & GitHub
-- Prompt Engineering
+### 🔥 LPG Gas Leak Detection System using IoT
 
----
+An IoT-based safety system designed to detect LPG gas leakage and provide alerts to users.
 
-## 📊 GitHub Stats
+**Key Features:**
 
-![Jaya's GitHub stats](https://github-readme-stats.vercel.app/api?username=jaya8940&show_icons=true&theme=tokyonight)
+* Detects LPG gas leakage using gas sensors
+* Sends real-time alerts through Blynk
+* Supports email notification
+* Uses Arduino and IoT components
+* Helps improve safety through early leak detection
 
----
-
-## 🔥 Streak
-
-![GitHub Streak](https://streak-stats.demolab.com?user=jaya8940&theme=tokyonight)
+**Technologies:** Arduino • IoT • Gas Sensor • Blynk • Embedded Systems
 
 ---
 
-## 💻 Most Used Languages
+### 🤖 AI-Powered Leave Management Agent
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jaya8940&layout=compact&theme=tokyonight)
+An intelligent leave request management system designed to automate and simplify leave-related processes.
+
+**Key Features:**
+
+* Processes employee leave requests
+* Evaluates leave eligibility and policy conditions
+* Provides automated leave decisions
+* Reduces manual effort in leave management
+* Uses rule-based AI logic for decision support
+
+**Technologies:** Java • Web Technologies • AI Concepts • Prompt Engineering
 
 ---
 
-## 🌐 Connect with Me
+## 🎯 Career Objective
 
-- GitHub: https://github.com/jaya8940
-- LinkedIn: *(Add your LinkedIn URL here)*
+To begin my career as a **Software Developer** where I can apply my knowledge of **Java, web development, databases, and problem-solving** to build reliable software solutions while continuously improving my technical and professional skills.
 
 ---
 
-⭐ Thanks for visiting my profile!
+## 📈 GitHub Statistics
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=jaya8940&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="Jaya Kumar's GitHub Statistics"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=jaya8940&theme=tokyonight&hide_border=true"
+    alt="Jaya Kumar's GitHub Streak"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaya8940&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages"
+  />
+</p>
+
+---
+
+## 🤝 Connect With Me
+
+<p>
+  <a href="https://github.com/jaya8940">
+    <img src="https://img.shields.io/badge/GitHub-jaya8940-181717?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+📧 **Email:** Add your professional email here
+
+🔗 **LinkedIn:** Add your LinkedIn profile URL here
+
+---
+
+<p align="center">
+  <b>Open to learning, collaboration, internships, and software development opportunities.</b>
+</p>
+
+<p align="center">
+  ⭐ Thank you for visiting my GitHub profile!
+</p>
