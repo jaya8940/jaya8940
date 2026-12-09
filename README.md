@@ -104,9 +104,10 @@ I'm a **Computer Science and Business Systems (CSBS)** undergraduate who enjoys 
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-jaya8940-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jaya8940)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+## 🌐 Connect with Me
 
+[![GitHub](https://img.shields.io/badge/GitHub-JAYA8940-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jaya8940)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jayakumar-b-71928b32b/)
 </div>
 
 <br/>
